@@ -1,0 +1,29 @@
+name: Suggest someone else's work
+description: Someone else's work, made the 1mb way, suggested for a page on 1mb.dev.
+labels: ["suggestion"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        The bar: one person answers for every part of the work, alone or inside a team, and a stranger can try it for free.
+
+        1mb picks some suggestions, not all, and lists a pick without asking its maker. A suggestion not picked closes with no reason given. For your own work, use [the submission form](https://github.com/1mb-dev/kept/issues/new?template=submission.yml).
+  - type: input
+    id: try
+    attributes:
+      label: Where to try it
+      description: A link a stranger can open and use for free.
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Source
+      description: A link to its repo on GitHub.
+    validations:
+      required: true
+  - type: input
+    id: use
+    attributes:
+      label: How you use it
+      description: One line on what you use it for.

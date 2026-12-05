@@ -1,0 +1,38 @@
+name: Put your work forward
+description: Your own work, made the 1mb way, for a page on 1mb.dev.
+labels: ["submission"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        The bar: one person answers for every part of the work, alone or inside a team, and a stranger can try it for free. The work needs a public repo on GitHub. If it also has a site, the site and the repo need to link to each other.
+
+        A draft of the page comes to this issue for your changes before anything lists. For someone else's work, use [the suggestion form](https://github.com/1mb-dev/kept/issues/new?template=suggestion.yml).
+  - type: input
+    id: try
+    attributes:
+      label: Where to try it
+      description: A link a stranger can open and use for free.
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Source
+      description: A link to its public repo.
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why it exists
+      description: The problem it answers, and where you want it to go. A line or two.
+    validations:
+      required: true
+  - type: checkboxes
+    id: consent
+    attributes:
+      label: Before you submit
+      options:
+        - label: 1mb writes the page in its own words, from these notes and a run of your work. The page's address stays, even after a withdrawal.
+          required: true
